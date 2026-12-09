@@ -259,5 +259,25 @@
         "ImageSource": null,
         "Completed": "2026-10-09",
         "IsFeatured": true
+    },
+        {
+        "Title": "Project Managment",
+        "Description": "A client-side project and task manager built with React 19, Vite, and Tailwind CSS.",
+        "TechStack": [
+            "React",
+            "JavaScript",
+            "Tailwind CSS",
+            "Podman",
+            "Docker",
+            "Jenkins"
+        ],
+        "Categories":[
+            "Personal",
+            "Web"
+        ],
+        "Link": "https://project-manager.apps.alexpaquette.dev",
+        "ImageSource": null,
+        "Completed": "2026-12-09",
+        "IsFeatured": false
     }
 ]
