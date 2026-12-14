@@ -260,7 +260,7 @@
         "Completed": "2026-10-09",
         "IsFeatured": true
     },
-        {
+    {
         "Title": "Project Managment",
         "Description": "A client-side project and task manager built with React 19, Vite, and Tailwind CSS.",
         "TechStack": [
@@ -278,6 +278,26 @@
         "Link": "https://project-manager.apps.alexpaquette.dev",
         "ImageSource": null,
         "Completed": "2026-12-09",
+        "IsFeatured": false
+    },
+    {
+        "Title": "Quiz App",
+        "Description": "A React-based quiz application featuring multiple quizzes, timed questions, instant feedback, and browser-based result history.",
+        "TechStack": [
+            "React",
+            "JavaScript",
+            "Podman",
+            "Docker",
+            "Jenkins",
+            "CSS"
+        ],
+        "Categories":[
+            "Personal",
+            "Web"
+        ],
+        "Link": "",
+        "ImageSource": null,
+        "Completed": "2026-12-13",
         "IsFeatured": false
     }
 ]
